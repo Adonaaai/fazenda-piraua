@@ -20,8 +20,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preload" as="image" href="assets/vale.webp" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/vale-vertical.webp" media="(aspect-ratio < 1/1)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/hero-vale.webp" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/hero-vertical.webp" media="(aspect-ratio < 1/1)" fetchpriority="high">
   <link rel="preload" as="font" href="assets/fonts/cormorant-garamond-normal.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="assets/fonts/cormorant-garamond-italic.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="assets/fonts/montserrat-normal.woff2" type="font/woff2" crossorigin>
@@ -86,14 +86,15 @@
     <section class="hero" id="inicio" aria-labelledby="titulo">
       <div class="slides">
         <picture class="slide active">
-          <source media="(aspect-ratio < 1/1)" srcset="assets/vale-vertical.webp">
-          <img src="assets/vale.webp" fetchpriority="high" alt="Luz do entardecer sobre o vale visto da varanda da Fazenda Pirauá" width="2200" height="1160">
+          <source media="(aspect-ratio < 1/1)" srcset="assets/hero-vertical.webp">
+          <img src="assets/hero-vale.webp" fetchpriority="high" alt="Luz do entardecer sobre o vale visto da varanda da Fazenda Pirauá" width="3024" height="1595">
         </picture>
         <picture class="slide" aria-hidden="true">
-          <img src="assets/salao.webp" fetchpriority="low" alt="Mesas de madeira e luminárias acesas no salão aberto para o vale" width="828" height="1170">
+          <source media="(aspect-ratio < 1/1)" srcset="assets/hero-varanda-vertical.webp">
+          <img src="assets/hero-varanda.webp" fetchpriority="low" alt="Visitante na varanda panorâmica diante das colinas de Pirauá" width="3024" height="1740">
         </picture>
         <picture class="slide" aria-hidden="true">
-          <img src="assets/pergolado.webp" fetchpriority="low" alt="Banco rústico à sombra do pergolado florido" width="1100" height="1455">
+          <img src="assets/hero-jardim.webp" fetchpriority="low" alt="Banco rústico à sombra do pergolado florido" width="1440" height="1905">
         </picture>
       </div>
       <div class="hero-copy">

@@ -184,7 +184,7 @@ nav a:hover::after, nav a[aria-current]::after { transform: scaleX(1); }
 .slide.active { opacity: 1; z-index: 1; }
 .slide img, .photo img, .invitation img { width: 100%; height: 100%; object-fit: cover; }
 .slide img { object-position: 35% 46%; }
-.slide:nth-child(2) img { object-position: center 62%; }
+.slide:nth-child(2) img { object-position: 68% 48%; }
 .slide:nth-child(3) img { object-position: center 57%; }
 .hero::after {
   content: "";
@@ -420,6 +420,7 @@ footer address a:hover { text-decoration: underline; }
 }
 @media (aspect-ratio < 1/1) {
   .slide:first-child img { object-position: 64% center; }
+  .slide:nth-child(2) img { object-position: 47% center; }
   .hero::after {
     background:
       linear-gradient(90deg, rgb(16 19 12 / .49), transparent 90%),
@@ -526,7 +527,7 @@ footer address a:hover { text-decoration: underline; }
   .open nav a { animation: appear .55s var(--ease) backwards; }
   @supports (animation-timeline: view()) {
     @keyframes drift { from { transform: translateY(-2.5%) scale(1.06); } to { transform: translateY(2.5%) scale(1.06); } }
-    .invitation img, .slides { animation: drift linear both; animation-timeline: view(); }
+    .invitation img { animation: drift linear both; animation-timeline: view(); }
   }
 }
 @media (prefers-reduced-motion: reduce) {
